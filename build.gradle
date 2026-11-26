@@ -1,0 +1,18 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+group = 'dev.veinminer.modern'
+version = '0.1.0-preview'
+base { archivesName = 'veinminer-26.2-neoforge' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+neoForge {
+    version = '26.2.0.95'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { veinminer { sourceSet(sourceSets.main) } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar') { from('LICENSE'); from('COPYING'); from('NOTICE.md') }

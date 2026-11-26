@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="LGPL-3.0-only"
+[[mods]]
+modId="veinminer"
+version="0.3.0-legacy-preview"
+displayName="VeinMiner (26.2 legacy preview)"
+authors="Original concept: Portablejim; independent rewrite preview"
+description='''Configurable connected-block mining for Minecraft 26.2. Experimental rewrite inspired by the original VeinMiner.'''
+[[dependencies.veinminer]]
+modId="neoforge"
+type="required"
+versionRange="[26.2.0.95,26.3)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.veinminer]]
+modId="minecraft"
+type="required"
+versionRange="[26.2]"
+ordering="NONE"
+side="BOTH"
